@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Api de Productos</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; }
+    input { padding: 8px; width: 45%; margin: 4px; }
+    button { padding: 8px 12px; cursor: pointer; margin: 4px; }
+    li { margin: 8px 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    #mensaje { margin-top: 10px; font-weight: bold; }
+    .error { color: red; }
+    .exito { color: green; }
+  </style>
+</head>
+<body>
+  <h1>Gestion de Productos</h1>
+
+  <input type="text" id="inputNombre" placeholder="Nombre del producto" />
+  <input type="number" id="inputPrecio" placeholder="Precio" />
+  <button id="btnAgregar">Agregar</button>
+  <button id="btnSincronizar">Sincronizar API</button>
+
+  <p id="mensaje"></p>
+  <ul id="listaProductos"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
